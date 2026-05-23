@@ -12,16 +12,15 @@
 
     <header >
 
-        <div class="bg-amber-950 w-full h-12 flex justify-around items-center text-sx text-white  ">
-
+<div class="bg-amber-950 w-full min-h-12 flex md:flex-row justify-center md:justify-around items-center text-xl text-white px-4 py-2 gap-2 md:gap-0">
             <div>
-                <p class="font-semibold">Indulge in premium handcrafted coffee</p>
+                <p class="font-semibold  hidden md:block ">Indulge in premium handcrafted coffee</p>
             </div>
 
              
-             <p> <i class="fa-solid fa-phone  p-10 cursor-pointer"> </i>+00 123 4567 890</p>
+             <p class="text-xs md:text-lg lg:text-xl "> <i class="fa-solid fa-phone  p-2 px-2 cursor-pointer"> </i>  +00 123 4567 890</p>
              
-             <p><i class="fa-solid fa-envelope cursor-pointer  p-10"></i>info@sarone.com</p>
+             <p class="text-xs md:text-lg lg:text-xl "><i class="fa-solid fa-envelope cursor-pointer p-2  px-2"></i>  info@sarone.com</p>
 
 
 
@@ -33,14 +32,14 @@
 
 
 
-<nav class="w-full h-20 flex justify-between items-center">
+<nav class="w-full max-h-20 flex lg:flex-row justify-between items-center px-4 md:px-8 py-4 gap-4" >
 
-<div class="text-4xl bold text-orange-300 font-[Montserrat] font-bold p-1.5 px-35 py-5 cursor-pointer">
+<div class="text-2xl sm:text-3xl md:text-4xl text-left md:text-center text-orange-300 font-[Montserrat] font-bold p-2 cursor-pointer ">
     SARONE
     <p  class="text-[15px] text-amber-950 font-mono p-0.5">COFFEE & CAFE</p>
 </div>
 
-<ul class="flex items-center font-semibold text-xl m-22 ">
+<ul class=" hidden md:flex items-center font-semibold  sm:text-xs md:text-lg lg:text-xl m-15 sm:m-18 md:m-20 lg:m-22   ">
 <li class="mx-4 cursor-pointer hover:underline">Home</li>
 <li class="mx-4 cursor-pointer hover:underline">Menu</li>
 <li class="mx-4 cursor-pointer hover:underline">Our Story</li>
@@ -50,7 +49,10 @@
 
 </ul>
 
+<div class="md:hidden" >
 
+    <a href=""  class="text-4xl">&#8801</a>
+</div>
 
 </nav>
 <!-- <div class="bg-[url('./coffee.png')] w-full h-screen bg-cover bg-center "></div> -->  
@@ -61,21 +63,23 @@
 
 
 <div 
-class="w-full h-screen bg-cover bg-center flex items-center"
-style="background-image: url('./coffee.png');">
+class="w-full min-h-screen bg-cover bg-center flex items-center px-4
+bg-[url('./coffee.png')]
+md:bg-[url('./coffee3.png')]" 
+style="background-image: url('./coffee.png'); ">
 
 
-<div class="mx-40  flex-col items-center">
-    <h1 class="text-7xl text-white font-[Montserrat] font-bold m-2">Savor the <br>
+<div class="mx-4 sm:mx-8 md:mx-16 lg:mx-32 ">
+    <h1 class=" text-5xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl   text-white font-[Montserrat] font-bold m-2">Savor the <br>
 Perfect Brew!</h1>
 
 
 
-<p class="m-2 text-amber-100 font-bold text-0.9xl font-[Playfair Display]">Indulge in premium handcrafted coffee made from
+<p class="m-2 text-amber-100 text-xs sm:text-lg md:text-xl lg:text-2xl font-bold text-0.9xl font-[Playfair Display]">Indulge in premium handcrafted coffee made from
 </p>
-<p class="m-2 text-amber-100 text-2xl font-[Playfair Display]">special coffee beans roasted to perfection</p>
+<p class="m-2 text-amber-100 text-lg sm:text-xl md:text-2xl lg:text-3xl font-[Playfair Display]">special coffee beans roasted to perfection</p>
 
-<button class="bg-orange-100 text-2xl rounded-xl p-2 m-4 font-bold text-amber-950 font-[poppins] hover:bg-white hover:text-amber-800  cursor-pointer">Order Now</button>
+<button class="bg-orange-100 text-lg sm:text-xl md:text-2xl rounded-xl px-4 py-2 m-4 font-bold text-amber-950 font-[poppins] hover:bg-white hover:text-amber-800  cursor-pointer">Order Now</button>
 
 </div>
 
@@ -92,12 +96,12 @@ Perfect Brew!</h1>
 <!-- why choose us section -->
 
 
-<div class="h-[600px] w-[] flex justify-around">
+<div class="min-h-[600px]  flex flex-col md:flex-row justify-around items-center px-4 py-10 gap-10 ">
 
 <div>
 <p class="text-3xl font-semibold m-7">FEATURED</p>
 
-<h1 class="text-8xl p-5 font-[Poppins]">Why Choose Us?</h1>
+<h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl p-5 font-[Poppins]">Why Choose Us?</h1>
 
 <p class=" from-stone-400 p-5">Carefully roasted beans, handcrafted beverages,
 and warm ambience for coffee lovers.
@@ -107,7 +111,7 @@ and warm ambience for coffee lovers.
 
 </div>
 
-<img class="w-[400px] h-[400px] rounded-b-2xl" src="coffee1.png" alt="">
+<img class="w-full max-w-[400px] h-auto rounded-2xl" src="coffee1.png" alt="">
 
 </div>
 
@@ -115,18 +119,14 @@ and warm ambience for coffee lovers.
 <!-- menu section -->
 
 
-<div class="flex justify-around m-15 p-5 items-center gap-20">
+<div class="flex flex-col sm:flex-col md:flex-row  justify-center p-5 items-center gap-10">
 
 
 
 
+    <div class=" bg-orange-200 flex-col justify-center items-center p-4 rounded-xl   ">
 
-
-
-
-    <div class=" bg-orange-200 flex-col justify-center items-center p-4 rounded-xl ">
-
-<img class=" object-cover" src="coffee1.png" alt="">
+<img class=" object-cover w-full rounded-xl" src="coffee1.png" alt="">
 
 <p>
     <h1 class="text-xl font-bold ">Espresso</h1>
@@ -212,25 +212,25 @@ and warm ambience for coffee lovers.
 
 <footer>
 
-<div class="w-full h-90 bg-cover bg-center flex items-center"
+<div class="w-full min-h-[500px] bg-cover bg-center flex items-center "
 style="background-image: url('./coffee2.png');">
 
 
 
 
-<div class="mx-40  flex-col items-center">
-    <h1 class="text-5xl text-white font-[poppins] font-bold m-2">Morning happy Hours</h1>
+<div class="mx-4 sm:mx-8 md:mx-16 lg:mx-32">
+    <h1 class="text-3xl sm:text-4xl md:text-5xl text-white font-[poppins] font-bold m-2">Morning happy Hours</h1>
 
 
 
-<p class="m-2 text-amber-100 font-bold text-0.9xl font-[Playfair Display]"> Lorem ipsum dolor, sit amet consectetur adipisicing elit. <br> Possimus nostrum corrupti quia quam expedita. <br> Aut sed nam sapiente veniam nostrum cumque in, <br> quam quibusdam nihil!Indulge in premium handcrafted coffee made from
+<p class="m-2 text-xs sm:text-lg md:text-xl text-amber-100 font-bold text-0.9xl font-[Playfair Display]"> Lorem ipsum dolor, sit amet consectetur adipisicing elit. <br> Possimus nostrum corrupti quia quam expedita. <br> Aut sed nam sapiente veniam nostrum cumque in.
 </p>
-<p class="m-2 text-amber-100 text-2xl font-[Playfair Display]">special coffee beans roasted to perfection</p>
+<p class="m-2 text-xs sm:text-lg md:text-xl text-amber-100  font-[Playfair Display]">special coffee beans roasted to perfection</p>
 
 <button class="bg-orange-100 text-2xl rounded-xl p-4 m-4 font-bold text-amber-950 font-[poppins] cursor-pointer hover:bg-amber-800 hover:text-amber-100">Visit US</button>
 
 
-<p class=" text-xl font-bold font-serif text-white p-3"> &copy; 2026 : Developed by Ankit</p>
+<p class="text-xl sm:text-2xl md:text-3xl font-bold font-serif text-white p-3"> &copy; 2026 : Developed by Ankit</p>
 
 </div>
 
