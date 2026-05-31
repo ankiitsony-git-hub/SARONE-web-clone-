@@ -6,7 +6,33 @@
   <link href="./src/output.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <title>SARONE</title>
+
+<style>
+.hero {
+  background-image: url('./coffee-small.png');
+  background-size: cover;
+  background-position: center;
+  height: 70vh;
+}
+
+@media (min-width: 850px) {
+  .hero {
+    background-image: url('./coffee-medium.png');
+  }
+}
+
+@media (min-width: 1224px) {
+  .hero {
+    background-image: url('./coffeestreached.png');
+  }
+}
+</style>
+
 </head>
+
+
+
+
 <body class="bg-orange-100" >
 
 
@@ -49,47 +75,50 @@
 
 </ul>
 
-<div class="md:hidden" >
-
-    <a href=""  class="text-4xl">&#8801</a>
+<div class="md:hidden">
+    <button id="menu-btn" class="text-4xl cursor-pointer ">
+    <i class="fa-solid fa-bars"></i>
+</button>
 </div>
 
 </nav>
-<!-- <div class="bg-[url('./coffee.png')] w-full h-screen bg-cover bg-center "></div> -->  
+
+<div id="mobile-menu" class="hidden md:hidden bg-orange-100 shadow-lg cursor-pointer">
+    <ul class="flex flex-col items-right  px-4 py-4 font-semibold">
+        <li class="py-2 hover:text-orange-500"><a href="#">Home</a></li>
+        <li class="py-2 hover:text-orange-500"><a href="#">Menu</a></li>
+        <li class="py-2 hover:text-orange-500"><a href="#">Our Story</a></li>
+        <li class="py-2 hover:text-orange-500"><a href="#">Locations</a></li>
+        <li class="py-2 hover:text-orange-500"><a href="#">Contact</a></li>
+        <li class="py-2 hover:text-orange-500"><a href="#">Order Now</a></li>
+    </ul>
+</div>
 
 
 
 
+<div class="hero w-full h-screen sm:h-[70vh] md:h-[80vh] lg:h-[90vh] xl:h-screen bg-cover bg-right  flex items-center px-4">
+    <div class="mx-4 sm:mx-8 md:mx-16 lg:mx-32">
+        <h1 class="text-5xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-7xl text-white font-[Montserrat] font-bold">
+            Savor the <br>
+            Perfect Brew!
+        </h1>
 
 
-<div 
-class="w-full min-h-screen bg-cover bg-center flex items-center px-4
-bg-[url('./coffee.png')]
-md:bg-[url('./coffee3.png')]" 
-style="background-image: url('./coffee.png'); ">
-
-
-<div class="mx-4 sm:mx-8 md:mx-16 lg:mx-32 ">
-    <h1 class=" text-5xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl   text-white font-[Montserrat] font-bold m-2">Savor the <br>
-Perfect Brew!</h1>
-
-
-
-<p class="m-2 text-amber-100 text-xs sm:text-lg md:text-xl lg:text-2xl font-bold text-0.9xl font-[Playfair Display]">Indulge in premium handcrafted coffee made from
+<p class="m-2 text-amber-100 text-xs sm:text-lg md:text-lg lg:text-xl font-bold text-0.9xl font-[Playfair Display]">Indulge in premium handcrafted coffee made from
 </p>
-<p class="m-2 text-amber-100 text-lg sm:text-xl md:text-2xl lg:text-3xl font-[Playfair Display]">special coffee beans roasted to perfection</p>
+<p class="m-2 text-amber-100 text-lg sm:text-xl md:text-xl lg:text-2xl font-[Playfair Display]">special coffee beans roasted to perfection</p>
 
 <button class="bg-orange-100 text-lg sm:text-xl md:text-2xl rounded-xl px-4 py-2 m-4 font-bold text-amber-950 font-[poppins] hover:bg-white hover:text-amber-800  cursor-pointer">Order Now</button>
 
+
+
+
+    </div>
 </div>
 
 
 
-
-</div>
-
-
-</div>
 
 
 
@@ -128,13 +157,12 @@ and warm ambience for coffee lovers.
 
 <img class=" object-cover w-full rounded-xl" src="coffee1.png" alt="">
 
-<p>
-    <h1 class="text-xl font-bold ">Espresso</h1>
+ 
+<div><h1 class="text-xl font-bold ">Espresso</h1>
     <p class="text-gray-600">Lorem ipsum dolor sit
     amet consectetur adipisicing elit.
      Possimus exercitationem aliquam 
-     similique voluptas soluta ullam.</p>
-</p>
+     similique voluptas soluta ullam.</p></div>
 
 <button class="bg-amber-950 text-amber-50 text-xl p-3 m-4 rounded-xl cursor-pointer hover:bg-amber-800 hover:text-amber-100 font-semibold font-sans items-center">Buy Now</button>
 
@@ -151,13 +179,12 @@ and warm ambience for coffee lovers.
 
 <img class="object-cover" src="coffee1.png" alt="">
 
-<p>
-    <h1 class="text-xl font-bold ">Latte</h1>
+ 
+<div><h1 class="text-xl font-bold ">Latte</h1>
     <p class="text-gray-600">Lorem ipsum dolor sit
     amet consectetur adipisicing elit.
      Possimus exercitationem aliquam 
-     similique voluptas soluta ullam.</p>
-</p>
+     similique voluptas soluta ullam.</p></div>
 
 <button class="bg-amber-950 text-amber-50 text-xl p-3 m-4 rounded-xl cursor-pointer hover:bg-amber-800 hover:text-amber-100 font-semibold font-sans items-center">Buy Now</button>
 
@@ -173,13 +200,12 @@ and warm ambience for coffee lovers.
 
 <img class="object-cover" src="coffee1.png" alt="">
 
-<p>
-    <h1 class="text-xl font-bold ">Cold brew</h1>
+<div><h1 class="text-xl font-bold ">Cold brew</h1>
     <p class="text-gray-600">Lorem ipsum dolor sit
     amet consectetur adipisicing elit.
      Possimus exercitationem aliquam 
-     similique voluptas soluta ullam.</p>
-</p>
+     similique voluptas soluta ullam.
+</p></div>
 
 <button class="bg-amber-950 text-amber-50 text-xl p-3 m-4 rounded-xl cursor-pointer hover:bg-amber-800 hover:text-amber-100 font-semibold font-sans items-center">Buy Now</button>
 
@@ -190,13 +216,11 @@ and warm ambience for coffee lovers.
 
 <img class="object-cover" src="coffee1.png" alt="">
 
-<p>
-    <h1 class="text-xl font-bold ">Cappuccino</h1>
+<div><h1 class="text-xl font-bold ">Cappuccino</h1>
     <p class="text-gray-600">Lorem ipsum dolor sit
     amet consectetur adipisicing elit.
      Possimus exercitationem aliquam 
-     similique voluptas soluta ullam.</p>
-</p>
+     similique voluptas soluta ullam.</p></div>
 
 <button class="bg-amber-950 text-amber-50 text-xl p-3 m-4 rounded-xl cursor-pointer hover:bg-amber-800 hover:text-amber-100  font-semibold font-sans items-center">Buy Now</button>
 
@@ -243,6 +267,25 @@ style="background-image: url('./coffee2.png');">
 </footer>
 
 
+
+
+<script>
+const menuBtn = document.getElementById("menu-btn");
+const mobileMenu = document.getElementById("mobile-menu");
+const icon = menuBtn.querySelector("i");
+
+menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+
+    if (mobileMenu.classList.contains("hidden")) {
+        icon.classList.remove("fa-xmark");
+        icon.classList.add("fa-bars");
+    } else {
+        icon.classList.remove("fa-bars");
+        icon.classList.add("fa-xmark");
+    }
+});
+</script>
 
 
 
